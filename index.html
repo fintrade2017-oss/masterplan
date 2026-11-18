@@ -6,17 +6,15 @@
     <title>SOTRATEC - Master Plan 2025 (Global Edition)</title>
     <style>
         :root {
-            /* Paleta Negra y Dorada */
-            --primary: #000000;      /* Negro puro */
-            --secondary: #1a1a1a;    /* Gris oscuro para textos secundarios */
-            --accent: #d4af37;       /* Dorado metálico */
-            --text: #e6edf3;        /* Texto claro para fondos oscuros */
-            --bg: #f9f9f9;           /* Fondo gris muy suave (Light Slides) */
-            --dark-bg: #0b0f19;      /* Fondo muy oscuro (Financial Slides) */
-            --panel: #161b22;         /* Panel oscuro */
-            --safe-green: #28a745;   /* Verde funcional */
-            --dubai-gold: #d4af37;   /* Dorado Dubái */
-            --madrid-dark: #333333;  /* Negro oscuro Madrid */
+            --primary: #000000;
+            --secondary: #1a1a1a;
+            --accent: #d4af37;
+            --text: #e6edf3;
+            --bg: #f9f9f9;
+            --dark-bg: #0b0f19;
+            --panel: #161b22;
+            --safe-green: #28a745;
+            --panama-gold: #d4af37;
         }
 
         body { 
@@ -28,7 +26,6 @@
             transition: background 0.3s;
         }
 
-        /* --- ESTILOS GENERALES (Light Slides) --- */
         .slide { 
             background: white; 
             max-width: 1100px; 
@@ -59,7 +56,6 @@
             text-transform: uppercase;
         }
 
-        /* --- ESTILOS DARK MODE (Financial Slides) --- */
         .financial-slide { 
             background: var(--dark-bg); 
             border: 1px solid #30363d; 
@@ -96,20 +92,6 @@
             text-align: center;
         }
         
-        .financial-slide h2 { 
-            color: #fff; 
-            font-size: 20px; 
-            margin-top: 30px; 
-        }
-
-        /* --- TABLAS Y COMPONENTES --- */
-        table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 13px; }
-        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
-        th { background-color: var(--primary); color: var(--accent); text-transform: uppercase; font-size: 11px; }
-        tr:nth-child(even) { background-color: #f9f9f9; }
-        .total-row { background-color: #f8f9fa; font-weight: bold; border-top: 2px solid var(--primary); }
-        
-        /* Financial Table Styles */
         .table-dark { border: 1px solid #30363d; width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 13px; }
         .table-dark th { background: rgba(255,255,255,0.05); color: var(--accent); padding: 12px; text-align: left; text-transform: uppercase; border-bottom: 2px solid #30363d; }
         .table-dark td { padding: 12px; border-bottom: 1px solid #30363d; color: #e6edf3; }
@@ -117,7 +99,6 @@
         .row-highlight { background: rgba(212, 175, 55, 0.1); }
         .row-total { background: var(--primary); color: var(--accent); font-weight: bold; font-size: 16px; }
 
-        /* --- DASHBOARD & KPIs --- */
         .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 30px 0; }
         .stat-card { padding: 20px; border-radius: 10px; text-align: center; color: white; border: 1px solid rgba(255,255,255,0.1); background: rgba(255,255,255,0.05); }
         
@@ -126,7 +107,6 @@
         .kpi-title { font-size: 10px; text-transform: uppercase; color: #888; letter-spacing: 1px; }
         .kpi-val { font-size: 18px; font-weight: bold; color: var(--accent); display: block; margin-top: 5px; }
 
-        /* --- VAULT FLOW (Golden Box) --- */
         .vault-flow { display: flex; justify-content: space-between; align-items: center; margin: 40px 0; background: rgba(0,0,0,0.4); padding: 30px; border-radius: 15px; border: 1px solid var(--accent); flex-wrap: wrap; }
         .step { width: 22%; text-align: center; min-width: 150px; margin-bottom: 20px; }
         .step-box { border: 1px solid #444; padding: 15px; border-radius: 8px; background: #0d1117; min-height: 100px; display: flex; flex-direction: column; justify-content: center; }
@@ -134,47 +114,16 @@
         .tag-red { background: #d42a2a; color: white; padding: 3px 7px; border-radius: 4px; font-size: 9px; font-weight: bold; margin: 5px auto; width: fit-content; }
         .tag-green { background: var(--safe-green); color: white; padding: 3px 7px; border-radius: 4px; font-size: 9px; font-weight: bold; margin: 5px auto; width: fit-content; }
 
-        /* --- SECURITY GRID --- */
         .sec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
         .sec-card { background: rgba(212, 175, 55, 0.05); border: 1px solid var(--accent); padding: 20px; border-radius: 10px; }
         .sec-card h3 { color: var(--accent); margin-top: 0; font-size: 15px; }
         .sec-card p { font-size: 12px; color: #aaa; }
 
-        /* --- UTILS --- */
         .total-box { margin-top: 30px; background: #1e293b; color: var(--accent); padding: 25px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; border: 1px solid var(--accent); }
         .total-amount { font-size: 32px; font-weight: bold; }
         .notes { font-size: 12px; color: #64748b; margin-top: 20px; font-style: italic; }
         .badge { padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: bold; color: white; text-transform: uppercase; }
         
-        .footer { text-align: center; padding: 40px; color: #484f58; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; background: #fff; }
-        .financial-footer { text-align: center; padding: 40px; color: #666; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; border-top: 1px solid #333; margin-top: 40px; }
-
-        /* --- OTROS --- */
-        .grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 20px; }
-        .profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
-        .profile-card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; position: relative; background: #fff; }
-        .profile-card h3 { color: var(--primary); margin-top: 0; display: flex; align-items: center; }
-        .skills { font-size: 13px; margin-top: 10px; }
-        .skills strong { color: var(--accent); }
-        .tech-stack-box { background: #1a1a1a; color: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; border: 1px solid var(--accent); }
-        .stack-item { display: inline-block; width: 30%; vertical-align: top; padding: 10px; border-right: 1px solid #444; }
-        .stack-item:last-child { border: none; }
-        .role-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
-        .role-card { background: #fff; border: 1px solid #eee; padding: 25px; border-radius: 12px; border-bottom: 5px solid var(--primary); }
-        .feature-list { font-size: 13px; line-height: 1.6; padding-left: 20px; }
-        .feature-list strong { color: var(--accent); }
-        .offer-box { background: #1a1a1a; color: white; padding: 25px; border-radius: 10px; margin-top: 30px; border: 1px solid var(--accent); }
-        .offer-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; text-align: center; margin-top: 20px;}
-        .offer-val { font-size: 20px; font-weight: bold; color: var(--accent); display: block; margin-bottom: 5px; }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .summary-grid, .summary-banner, .vault-flow, .sec-grid, .role-grid, .offer-grid, .stack-item, .profile-grid { grid-template-columns: 1fr; width: 100%; display: block; border: none; }
-            .step { width: 100%; margin-bottom: 20px; }
-            .slide, .financial-slide { padding: 30px 20px; margin: 20px 10px; }
-        }
-
-        /* Idiomas */
         body.english-mode .lang-es { display: none; }
         body:not(.english-mode) .lang-en { display: none; }
         
@@ -182,12 +131,10 @@
         .lang-btn { background-color: var(--primary); color: var(--accent); border: 2px solid var(--accent); padding: 10px 20px; font-family: 'Segoe UI', sans-serif; font-weight: bold; font-size: 12px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; border-radius: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: all 0.3s ease; }
         .lang-btn:hover { background-color: var(--accent); color: var(--primary); }
         .cover-logo { max-width: 200px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
-
     </style>
 </head>
-<body>
+<body class="">
 
-    <!-- Botón de cambio de idioma -->
     <div class="lang-btn-container">
         <button class="lang-btn" onclick="toggleLanguage()" id="langBtn">EN / ES</button>
     </div>
@@ -200,20 +147,18 @@
             <p style="font-size: 14px; letter-spacing: 3px; text-transform: uppercase; margin-top: -10px; color: var(--accent);">Private Project Management Company</p>
             <div style="width: 100px; height: 3px; background: var(--accent); margin: 25px auto;"></div>
             <div class="lang-es">
-                <h2 style="font-size: 20px; color: var(--primary); border: none; margin-top: 0;">Estructura Transcontinental: Asia - Oriente Medio - Europa - África - Caribe</h2>
+                <h2 style="font-size: 20px; color: var(--primary); border: none; margin-top: 0;">Estructura Transcontinental: Panamá - Europa - Minsk</h2>
                 <p style="font-size: 18px;">Ingeniería de Capital para Socios Institucionales</p>
                 <p><strong>Despliegue Operativo: 2025</strong></p>
             </div>
             <div class="lang-en">
-                <h2 style="font-size: 20px; color: var(--primary); border: none; margin-top: 0;">Transcontinental Structure: Asia - Middle East - Europe - Africa - Caribbean</h2>
+                <h2 style="font-size: 20px; color: var(--primary); border: none; margin-top: 0;">Transcontinental Structure: Panama - Europe - Minsk</h2>
                 <p style="font-size: 18px;">Capital Engineering for Institutional Partners</p>
                 <p><strong>Operational Deployment: 2025</strong></p>
             </div>
         </div>
     </div>
 
-    <!-- (Slides 2-13 omitidos en esta visualización por longitud, pero se asumen presentes en el archivo final) -->
-    
     <!-- SLIDE 14: PRESUPUESTO OPEX (EUR) -->
     <div class="financial-slide">
         <div style="display:flex; justify-content:center; align-items:center; margin-bottom:20px;">
@@ -227,74 +172,56 @@
         <div class="summary-grid">
             <div class="stat-card" style="background: var(--primary);">
                 <small style="color:#aaa; text-transform:uppercase; font-size:10px;">
-                    <span class="lang-es">HUB FISCAL</span>
-                    <span class="lang-en">TAX HUB</span>
+                    <span class="lang-es">HUB FISCAL & MATRIZ</span>
+                    <span class="lang-en">TAX HUB & MATRIX</span>
                 </small>
-                <div style="font-size: 20px; font-weight: bold; color:var(--accent);">DUBÁI (DIFC)</div>
+                <div style="font-size: 18px; font-weight: bold; color:var(--accent);">CIUDAD DE PANAMÁ</div>
             </div>
             <div class="stat-card">
                 <small style="color:#aaa; text-transform:uppercase; font-size:10px;">
                     <span class="lang-es">CENTRO OPERATIVO</span>
                     <span class="lang-en">OPERATIONAL CENTER</span>
                 </small>
-                <div style="font-size: 20px; font-weight: bold; color: #fff;">BARCELONA (WTC)</div>
+                <div style="font-size: 18px; font-weight: bold; color: #fff;">BARCELONA (WTC)</div>
             </div>
             <div class="stat-card">
                 <small style="color:#aaa; text-transform:uppercase; font-size:10px;">
-                    <span class="lang-es">BACK-OFFICE</span>
-                    <span class="lang-en">BACK-OFFICE</span>
+                    <span class="lang-es">BACK-OFFICE & IT</span>
+                    <span class="lang-en">BACK-OFFICE & IT</span>
                 </small>
-                <div style="font-size: 20px; font-weight: bold; color: #fff;">MINSK / PANAMÁ</div>
+                <div style="font-size: 18px; font-weight: bold; color: #fff;">MINSK</div>
             </div>
         </div>
 
         <table class="table-dark">
             <thead>
                 <tr>
-                    <th>
-                        <span class="lang-es">Ubicación / Concepto</span>
-                        <span class="lang-en">Location / Concept</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Personal / Detalle</span>
-                        <span class="lang-en">Staff / Detail</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Coste Fijo Anual</span>
-                        <span class="lang-en">Annual Fixed Cost</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Cargas / Estructura</span>
-                        <span class="lang-en">Charges / Structure</span>
-                    </th>
+                    <th><span class="lang-es">Ubicación / Concepto</span><span class="lang-en">Location / Concept</span></th>
+                    <th><span class="lang-es">Personal / Detalle</span><span class="lang-en">Staff / Detail</span></th>
+                    <th><span class="lang-es">Coste Fijo Anual</span><span class="lang-en">Annual Fixed Cost</span></th>
+                    <th><span class="lang-es">Cargas / Estructura</span><span class="lang-en">Charges / Structure</span></th>
                 </tr>
             </thead>
             <tbody>
                 <tr class="row-highlight">
                     <td colspan="4">
                         <span class="badge" style="background:var(--primary);">
-                            <span class="lang-es">DUBÁI - Matriz & Compliance</span>
-                            <span class="lang-en">DUBAI - Matrix & Compliance</span>
+                            <span class="lang-es">CIUDAD DE PANAMÁ - Matriz & Compliance</span>
+                            <span class="lang-en">PANAMA CITY - Matrix & Compliance</span>
                         </span>
                     </td>
                 </tr>
                 <tr>
-                    <td>
-                        <span class="lang-es">Abogado Senior (Residente)</span>
-                        <span class="lang-en">Senior Lawyer (Resident)</span>
-                    </td>
-                    <td>1 Persona (Compliance Officer)</td>
-                    <td class="val">90.000 €</td>
-                    <td>
-                        <span class="lang-es">Visa/Insurance incl.</span>
-                        <span class="lang-en">Visa/Insurance incl.</span>
-                    </td>
+                    <td><span class="lang-es">Asesor Legal / Compliance Senior</span><span class="lang-en">Senior Legal / Compliance Advisor</span></td>
+                    <td>1 Persona (Residente Panamá)</td>
+                    <td class="val">75.000 €</td>
+                    <td><span class="lang-es">Estructura Corporativa</span><span class="lang-en">Corporate Structure</span></td>
                 </tr>
                 <tr>
-                    <td>Oficina DIFC (Serviced Office)</td>
-                    <td>Sustancia Real - Gate Avenue</td>
+                    <td>Oficina Corporativa (Panamá Hub)</td>
+                    <td>Sustancia Real - Área Bancaria</td>
                     <td class="val">-</td>
-                    <td class="val">25.000 €</td>
+                    <td class="val">20.000 €</td>
                 </tr>
 
                 <tr class="row-highlight">
@@ -312,10 +239,7 @@
                     <td class="val">86.400 € (SS 32%)</td>
                 </tr>
                 <tr>
-                    <td>
-                        <span class="lang-es">Coordinadoras Rusas</span>
-                        <span class="lang-en">Russian Coordinators</span>
-                    </td>
+                    <td><span class="lang-es">Coordinadoras Rusas</span><span class="lang-en">Russian Coordinators</span></td>
                     <td>2 Personas (Front Desk)</td>
                     <td class="val">75.000 €</td>
                     <td class="val">24.000 € (SS 32%)</td>
@@ -330,28 +254,19 @@
                 <tr class="row-highlight">
                     <td colspan="4">
                         <span class="badge" style="background:var(--safe-green);">
-                            <span class="lang-es">MINSK & PANAMÁ - Control & Data</span>
-                            <span class="lang-en">MINSK & PANAMA - Control & Data</span>
+                            <span class="lang-es">MINSK - Control, Data & IT</span>
+                            <span class="lang-en">MINSK - Control, Data & IT</span>
                         </span>
                     </td>
                 </tr>
                 <tr>
-                    <td>
-                        <span class="lang-es">Contable / IT Manager (Minsk)</span>
-                        <span class="lang-en">Accountant / IT Manager (Minsk)</span>
-                    </td>
+                    <td><span class="lang-es">Contable / IT Manager (Minsk)</span><span class="lang-en">Accountant / IT Manager (Minsk)</span></td>
                     <td>1 Persona (Remoto)</td>
                     <td class="val">25.000 €</td>
-                    <td>
-                        <span class="lang-es">Infraestructura IT</span>
-                        <span class="lang-en">IT Infrastructure</span>
-                    </td>
+                    <td><span class="lang-es">Infraestructura IT</span><span class="lang-en">IT Infrastructure</span></td>
                 </tr>
                 <tr>
-                    <td>
-                        <span class="lang-es">Conectividad Global</span>
-                        <span class="lang-en">Global Connectivity</span>
-                    </td>
+                    <td><span class="lang-es">Conectividad Global</span><span class="lang-en">Global Connectivity</span></td>
                     <td>Starlink (8 nodos) + VPN</td>
                     <td class="val">-</td>
                     <td class="val">12.000 €</td>
@@ -365,25 +280,19 @@
                 <span class="lang-en">TOTAL ANNUAL FIXED COST (ESTIMATED)</span>
                 <br>
                 <small style="color: white; opacity: 0.8;">
-                    <span class="lang-es">Estructura operativa para gestionar 2.000 MM € / año</span>
-                    <span class="lang-en">Operational structure to manage 2.000 MM € / year</span>
+                    <span class="lang-es">Estructura operativa optimizada para 2.000 MM € / año</span>
+                    <span class="lang-en">Optimized operational structure to manage 2.000 MM € / year</span>
                 </small>
             </div>
-            <div class="total-amount">712.400 €</div>
+            <div class="total-amount">692.400 €</div>
         </div>
 
         <div class="notes">
-            * 
-            <span class="lang-es">No incluye el <strong>0,1% de bonus variable</strong> por volumen de facturación cerrada, el cual se autofinancia con el éxito de las operaciones.</span>
-            <span class="lang-en">Does not include <strong>0.1% variable bonus</strong> on billing volume, which is self-funded by operational success.</span>
+            - <span class="lang-es">No incluye el <strong>0,1% de bonus variable</strong> por volumen de facturación cerrada.</span>
+            <span class="lang-en">Does not include <strong>0.1% variable bonus</strong> on billing volume.</span>
             <br>
-            * 
-            <span class="lang-es">No incluye gastos de viaje de la Dirección Ejecutiva (Panamá).</span>
-            <span class="lang-en">Does not include Executive Management travel expenses (Panama).</span>
-            <br>
-            * 
-            <span class="lang-es">Los costes de Dubái se basan en licencias del DIFC, las cuales otorgan el mayor prestigio bancario mundial.</span>
-            <span class="lang-en">Dubai costs are based on DIFC licenses, which grant the highest global banking prestige.</span>
+            - <span class="lang-es">El Hub central operativo se consolida en Ciudad de Panamá y Barcelona con soporte técnico en Minsk.</span>
+            <span class="lang-en">The main operational hub is consolidated in Panama City and Barcelona with technical support in Minsk.</span>
         </div>
     </div>
 
@@ -391,38 +300,27 @@
     <div class="financial-slide">
         <h1 style="text-align: center; border: none; font-size: 40px; margin-bottom: 0;">SOTRATEC</h1>
         <p style="text-align: center; color: var(--accent); font-weight: bold; letter-spacing: 5px; margin-top: 5px;">
-            <span class="lang-es">ESTRATEGIA TRANSNACIONAL 2025-2028</span>
-            <span class="lang-en">TRANSNATIONAL STRATEGY 2025-2028</span>
+            <span class="lang-es">ESTRATEGIA TRANSNACIONAL PANAMÁ - BARCELONA - MINSK</span>
+            <span class="lang-en">TRANSNATIONAL STRATEGY PANAMA - BARCELONA - MINSK</span>
         </p>
         
         <div class="summary-banner">
             <div class="kpi">
-                <span class="kpi-title">
-                    <span class="lang-es">Volumen Trimestral</span>
-                    <span class="lang-en">Quarterly Volume</span>
-                </span>
+                <span class="kpi-title"><span class="lang-es">Volumen Trimestral</span><span class="lang-en">Quarterly Volume</span></span>
                 <span class="kpi-val">$1.000 MM</span>
             </div>
             <div class="kpi">
-                <span class="kpi-title">
-                    <span class="lang-es">Fee Principal (HK)</span>
-                    <span class="lang-en">Main Fee (HK)</span>
-                </span>
+                <span class="kpi-title"><span class="lang-es">Fee Principal</span><span class="lang-en">Main Fee</span></span>
                 <span class="kpi-val">5,00%</span>
             </div>
             <div class="kpi">
-                <span class="kpi-title">
-                    <span class="lang-es">Rebate Atípico Big4</span>
-                    <span class="lang-en">Atypical Big4 Rebate</span>
-                </span>
+                <span class="kpi-title"><span class="lang-es">Rebate Big4</span><span class="lang-en">Big4 Rebate</span></span>
                 <span class="kpi-val">50% s/Auditoría</span>
             </div>
             <div class="kpi">
-                <span class="kpi-title">
-                    <span class="lang-es">Impuestos Hub</span>
-                    <span class="lang-en">Hub Tax</span>
-                </span>
-                <span class="kpi-val">9% (Dubái)</span>
+                <span class="kpi-title"><span class="lang-es">Fiscalidad Hub</span><span class="lang-en">Hub Tax</span></span>
+                <span class="lang-en">Territorial (Panamá)</span>
+                <span class="lang-es">Territorial (Panamá)</span>
             </div>
         </div>
     </div>
@@ -434,183 +332,41 @@
             <span class="lang-en">"Golden Box" Protocol: The Armored Bridge</span>
         </h1>
         <p style="font-size: 14px; color: #888;">
-            <span class="lang-es">Interconexión segura entre Solicitantes, Big 4 y Capital en Hong Kong.</span>
-            <span class="lang-en">Secure interconnection between Applicants, Big 4 and Capital in Hong Kong.</span>
+            <span class="lang-es">Interconexión segura entre Solicitantes, Big 4 y Capital en Hong Kong / Panamá.</span>
+            <span class="lang-en">Secure interconnection between Applicants, Big 4 and Capital in Hong Kong / Panama.</span>
         </p>
         
         <div class="vault-flow">
             <div class="step">
                 <div class="step-box">
                     <strong style="color:var(--accent)">1. CLIENTE</strong>
-                    <p style="font-size: 10px;">
-                        <span class="lang-es">Sube expediente a PWA Encriptada</span>
-                        <span class="lang-en">Uploads file to Encrypted PWA</span>
-                    </p>
+                    <p style="font-size: 10px;"><span class="lang-es">Sube expediente a PWA Encriptada</span><span class="lang-en">Uploads file to Encrypted PWA</span></p>
                 </div>
             </div>
             <div class="arrow">➤</div>
             <div class="step">
                 <div class="step-box" style="border-color: #fff;">
                     <strong style="color:#fff">2. BIG 4</strong>
-                    <div class="tag-red">
-                        <span class="lang-es">PAGADO POR CLIENTE</span>
-                        <span class="lang-en">PAID BY CLIENT</span>
-                    </div>
-                    <div class="tag-green">
-                        <span class="lang-es">50% REBATE A SOTRATEC</span>
-                        <span class="lang-en">50% REBATE TO SOTRATEC</span>
-                    </div>
-                    <p style="font-size: 9px;">
-                        <span class="lang-es">Validación y Sello Independiente</span>
-                        <span class="lang-en">Validation & Independent Seal</span>
-                    </p>
+                    <div class="tag-red"><span class="lang-es">PAGADO POR CLIENTE</span><span class="lang-en">PAID BY CLIENT</span></div>
+                    <div class="tag-green"><span class="lang-es">50% REBATE A SOTRATEC</span><span class="lang-en">50% REBATE TO SOTRATEC</span></div>
+                    <p style="font-size: 9px;"><span class="lang-es">Validación y Sello Independiente</span><span class="lang-en">Validation & Independent Seal</span></p>
                 </div>
             </div>
             <div class="arrow">➤</div>
             <div class="step">
-                <div class="step-box" style="border-color: var(--dubai-gold);">
-                    <strong style="color:var(--dubai-gold)">3. SOTRATEC HUB</strong>
-                    <p style="font-size: 10px;">
-                        <span class="lang-es">Cifrado AES-256 + Túnel STARLINK</span>
-                        <span class="lang-en">AES-256 Encryption + STARLINK Tunnel</span>
-                    </p>
+                <div class="step-box" style="border-color: var(--panama-gold);">
+                    <strong style="color:var(--panama-gold)">3. SOTRATEC HUB</strong>
+                    <p style="font-size: 10px;"><span class="lang-es">Cifrado AES-256 (Panamá / Barcelona)</span><span class="lang-en">AES-256 Encryption (Panama / Barcelona)</span></p>
                 </div>
             </div>
             <div class="arrow">➤</div>
             <div class="step">
                 <div class="step-box" style="border-color: #ff0000;">
-                    <strong style="color:#ff0000">4. HONG KONG</strong>
-                    <p style="font-size: 10px;">
-                        <span class="lang-es">Desembolso c/descuento de Nominal</span>
-                        <span class="lang-en">Disbursement w/ Nominal Discount</span>
-                    </p>
+                    <strong style="color:#ff0000">4. CIERRE</strong>
+                    <p style="font-size: 10px;"><span class="lang-es">Desembolso c/descuento de Nominal</span><span class="lang-en">Disbursement w/ Nominal Discount</span></p>
                 </div>
             </div>
         </div>
-        <p style="font-size: 12px; color: #888; font-style: italic;">
-            * 
-            <span class="lang-es">El cliente asume los honorarios de la Big 4 (~$300k-$500k por proyecto). SOTRATEC percibe el 50% de dicho fee por originación.</span>
-            <span class="lang-en">The client assumes Big 4 fees (~$300k-$500k per project). SOTRATEC receives 50% of said fee for origination.</span>
-        </p>
-    </div>
-
-    <!-- SLIDE 17: DETAILED COSTS (USD) -->
-    <div class="financial-slide">
-        <h1>
-            <span class="lang-es">Estructura Humana y Costes Operativos</span>
-            <span class="lang-en">Human Structure & Operating Costs</span>
-        </h1>
-        
-        <table class="table-dark">
-            <thead>
-                <tr>
-                    <th>
-                        <span class="lang-es">Localización / Rol</span>
-                        <span class="lang-en">Location / Role</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Personal / Concepto</span>
-                        <span class="lang-en">Staff / Concept</span>
-                    </th>
-                    <th class="val">
-                        <span class="lang-es">Anual (USD)</span>
-                        <span class="lang-en">Annual (USD)</span>
-                    </th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr style="background: rgba(212, 175, 55, 0.05);">
-                    <td colspan="3">
-                        <strong>BARCELONA - WTC CORNELLÀ (
-                            <span class="lang-es">Soporte & Cierre</span>
-                            <span class="lang-en">Support & Closing</span>
-                        )</strong>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Coordinadoras Rusas (VIP Front)</span>
-                        <span class="lang-en">Russian Coordinators (VIP Front)</span>
-                    </td>
-                    <td>2 Staff (Salario + Cargas SS)</td>
-                    <td class="val">$120.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Analistas Senior (Expertos Crédito)</span>
-                        <span class="lang-en">Senior Analysts (Credit Experts)</span>
-                    </td>
-                    <td>3 Staff (Salario + Cargas SS)</td>
-                    <td class="val">$240.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Analistas Junior (Soporte IA)</span>
-                        <span class="lang-en">Junior Analysts (AI Support)</span>
-                    </td>
-                    <td>3 Staff (Salario + Cargas SS)</td>
-                    <td class="val">$141.000</td>
-                </tr>
-                <tr>
-                    <td>Alquiler WTC Cornellà</td>
-                    <td>350m² + Gastos + Seguridad</td>
-                    <td class="val">$126.000</td>
-                </tr>
-                
-                <tr style="background: rgba(0, 86, 179, 0.05);">
-                    <td colspan="3">
-                        <strong>DUBÁI & MINSK (
-                            <span class="lang-es">Matriz & Data</span>
-                            <span class="lang-en">Matrix & Data</span>
-                        )</strong>
-                    </td>
-                </tr>
-                <tr>
-                    <td>Abogado Senior (DIFC)</td>
-                    <td>Compliance Officer (Residente)</td>
-                    <td class="val">$95.000</td>
-                </tr>
-                <tr>
-                    <td>Sustancia Económica DIFC</td>
-                    <td>Oficina Física + Licencia Financiera</td>
-                    <td class="val">$43.000</td>
-                </tr>
-                <tr>
-                    <td>Contable / IT Manager (Minsk)</td>
-                    <td>Gestión Remota 24/7</td>
-                    <td class="val">$25.000</td>
-                </tr>
-                
-                <tr style="background: rgba(40, 167, 69, 0.05);">
-                    <td colspan="3">
-                        <strong>
-                            <span class="lang-es">TECNOLOGÍA & COMUNICACIONES</span>
-                            <span class="lang-en">TECHNOLOGY & COMMUNICATIONS</span>
-                        </strong>
-                    </td>
-                </tr>
-                <tr>
-                    <td>Red Starlink Business</td>
-                    <td>8 Nodos Satelitales Independientes</td>
-                    <td class="val">$24.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Seguridad & IA</span>
-                        <span class="lang-en">Security & AI</span>
-                    </td>
-                    <td>APIs, VPN Quantum, Servidores Blindados</td>
-                    <td class="val">$18.000</td>
-                </tr>
-                <tr class="row-total">
-                    <td colspan="2">
-                        <span class="lang-es">TOTAL OPEX ANUAL FIJO (Mantenimiento Estructura)</span>
-                        <span class="lang-en">TOTAL ANNUAL FIXED OPEX (Structure Maintenance)</span>
-                    </td>
-                    <td class="val">$832.000</td>
-                </tr>
-            </tbody>
-        </table>
     </div>
 
     <!-- SLIDE 18: SECURITY -->
@@ -621,142 +377,26 @@
         </h1>
         <div class="sec-grid">
             <div class="sec-card">
-                <h3>
-                    <span class="lang-es">Sustancia Starlink</span>
-                    <span class="lang-en">Starlink Autonomy</span>
-                </h3>
-                <p>
-                    <span class="lang-es">Independencia absoluta de proveedores locales. Conexión satelital directa cifrada para Barcelona, Dubái, Minsk y Panamá.</span>
-                    <span class="lang-en">Absolute independence from local providers. Direct encrypted satellite connection for Barcelona, Dubai, Minsk and Panama.</span>
-                </p>
+                <h3><span class="lang-es">Sustancia Starlink</span><span class="lang-en">Starlink Autonomy</span></h3>
+                <p><span class="lang-es">Independencia absoluta de proveedores locales. Conexión satelital directa cifrada para Ciudad de Panamá, Barcelona y Minsk.</span><span class="lang-en">Absolute independence from local providers. Direct encrypted satellite connection for Panama City, Barcelona and Minsk.</span></p>
             </div>
             <div class="sec-card">
-                <h3>
-                    <span class="lang-es">Auditoría Ciega Big 4</span>
-                    <span class="lang-en">Blind Big 4 Audit</span>
-                </h3>
-                <p>
-                    <span class="lang-es">El cliente paga a la Big 4; nosotros recibimos el rebate. SOTRATEC no manipula los fondos de auditoría, eliminando riesgos legales.</span>
-                    <span class="lang-en">Client pays Big 4; we receive the rebate. SOTRATEC does not handle audit funds, eliminating legal risks.</span>
-                </p>
+                <h3><span class="lang-es">Cifrado Cuántico VPN</span><span class="lang-en">Quantum VPN Encryption</span></h3>
+                <p><span class="lang-es">Túneles privados permanentes interconectando los nodos de gestión en América y Europa.</span><span class="lang-en">Permanent private private tunnels interconnecting management nodes in Americas and Europe.</span></p>
             </div>
             <div class="sec-card">
-                <h3>
-                    <span class="lang-es">Túnel de Hong Kong</span>
-                    <span class="lang-en">Hong Kong Tunnel</span>
-                </h3>
-                <p>
-                    <span class="lang-es">Envío de expedientes mediante túnel punto a punto. Solo los administradores en Panamá poseen las llaves de acceso final.</span>
-                    <span class="lang-en">Sending files via point-to-point tunnel. Only administrators in Panama hold the final access keys.</span>
-                </p>
+                <h3><span class="lang-es">Auditoría Blockchain</span><span class="lang-en">Blockchain Audit</span></h3>
+                <p><span class="lang-es">Registro inmutable de trazabilidad documental en expedientes de financiación.</span><span class="lang-en">Immutable record of document traceability in financing files.</span></p>
             </div>
         </div>
-    </div>
-
-    <!-- SLIDE 19: TREASURY -->
-    <div class="financial-slide">
-        <h1>
-            <span class="lang-es">Plan de Tesorería (Revenue Stream 1 + 2)</span>
-            <span class="lang-en">Treasury Plan (Revenue Stream 1 + 2)</span>
-        </h1>
-        <table class="table-dark">
-            <thead>
-                <tr>
-                    <th>
-                        <span class="lang-es">Meses 1-24</span>
-                        <span class="lang-en">Months 1-24</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Ingreso HK (5%)</span>
-                        <span class="lang-en">HK Income (5%)</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Ingreso Atípico Big4</span>
-                        <span class="lang-en">Atypical Big4 Income</span>
-                    </th>
-                    <th>
-                        <span class="lang-es">Beneficio Neto (USD)</span>
-                        <span class="lang-en">Net Profit (USD)</span>
-                    </th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>
-                        <span class="lang-es">Semestre 1 (2B Vol.)</span>
-                        <span class="lang-en">Semester 1 (2B Vol.)</span>
-                    </td>
-                    <td class="val">$100.000.000</td>
-                    <td class="val">$4.000.000</td>
-                    <td class="val">$92.218.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Semestre 2 (2B Vol.)</span>
-                        <span class="lang-en">Semester 2 (2B Vol.)</span>
-                    </td>
-                    <td class="val">$100.000.000</td>
-                    <td class="val">$4.000.000</td>
-                    <td class="val">$92.218.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Semestre 3 (2B Vol.)</span>
-                        <span class="lang-en">Semester 3 (2B Vol.)</span>
-                    </td>
-                    <td class="val">$100.000.000</td>
-                    <td class="val">$4.000.000</td>
-                    <td class="val">$92.218.000</td>
-                </tr>
-                <tr>
-                    <td>
-                        <span class="lang-es">Semestre 4 (2B Vol.)</span>
-                        <span class="lang-en">Semester 4 (2B Vol.)</span>
-                    </td>
-                    <td class="val">$100.000.000</td>
-                    <td class="val">$4.000.000</td>
-                    <td class="val">$92.218.000</td>
-                </tr>
-                <tr class="row-total">
-                    <td colspan="3">
-                        <span class="lang-es">CAJA ACUMULADA MES 24 (Neto después de Impuestos 9%)</span>
-                        <span class="lang-en">ACCUMULATED CASH MONTH 24 (Net after 9% Taxes)</span>
-                    </td>
-                    <td class="val" style="font-size: 22px; color:var(--accent);">$368.872.000</td>
-                </tr>
-            </tbody>
-        </table>
-        <p style="font-size: 11px; text-align: center; margin-top: 20px; color: #888;">
-            * 
-            <span class="lang-es">Cálculo estimado sobre facturación mínima de $1B/trimestre. Beneficio neto incluye deducción de OPEX, Bonus Staff (0,11%) e Impuestos en Dubái.</span>
-            <span class="lang-en">Estimated calculation based on minimum billing of $1B/quarter. Net profit includes deduction of OPEX, Staff Bonus (0.11%) and Taxes in Dubai.</span>
-        </p>
-    </div>
-
-    <!-- FOOTER FINAL -->
-    <div class="financial-footer">
-        <div style="display:flex; align-items:center; justify-content:center; gap:15px; margin-bottom:10px;">
-            <img src="https://z-cdn-media.chatglm.cn/files/8ca0a785-2bca-41d4-a112-10897158a3d7.png?auth_key=1867017678-38a69bb84582496aa80f4092341fd772-0-b17aa3e77e7a76e9f210ab02096a0b0f" alt="Logo" style="height: 30px; opacity: 0.8;">
-            <span>SOTRATEC</span>
-        </div>
-        <span>
-            <span class="lang-es">Confidencial | Comité de Dirección 2025</span>
-            <span class="lang-en">Confidential | Executive Committee 2025</span>
-        </span>
-        <br>
-        Dubái - Barcelona - Panamá - Minsk
     </div>
 
     <script>
         function toggleLanguage() {
             const body = document.body;
-            const btnText = document.getElementById('langBtn');
             body.classList.toggle('english-mode');
-            if (body.classList.contains('english-mode')) {
-                btnText.textContent = "CAMBIAR A ESPAÑOL";
-            } else {
-                btnText.textContent = "SWITCH TO ENGLISH";
-            }
+            const isEnglish = body.classList.contains('english-mode');
+            document.getElementById('langBtn').innerText = isEnglish ? 'ES / EN' : 'EN / ES';
         }
     </script>
 </body>
